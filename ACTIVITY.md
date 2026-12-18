@@ -1,3 +1,3 @@
 # birthdayyok
 
-<!-- log: active (guidelines pending) -->
+<!-- log: active -->
