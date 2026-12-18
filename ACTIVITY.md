@@ -1,3 +1,3 @@
 # birthdayyok
 
-<!-- community log active -->
+<!-- log: active -->
