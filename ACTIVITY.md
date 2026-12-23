@@ -1,3 +1,3 @@
-# birthdayyok - Main Repository
+# birthdayyok
 
 <!-- Status: Active development -->
